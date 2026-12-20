@@ -234,5 +234,25 @@
 [
 "PMI",
 "Purchasing managers' index: readings above 50 signal expansion."
+],
+[
+"Nasdaq Composite",
+"Index of Nasdaq-listed stocks, heavy on technology."
+],
+[
+"Dollar index",
+"DXY: value of the dollar against a basket of major currencies."
+],
+[
+"KOSPI",
+"South Korea's main stock index."
+],
+[
+"Yield curve inversion",
+"Short-term rates above long-term rates; often seen before recessions."
+],
+[
+"Korea discount",
+"Tendency for Korean stocks to trade below peers due to governance and North Korea risk."
 ]
 ]
