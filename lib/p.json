@@ -1,1 +1,406 @@
-[["Carl von Clausewitz","Prussian officer whose book On War treats war as a continuation of politics."],["Sun Tzu","Author traditionally credited with The Art of War, written in ancient China."],["Alfred Thayer Mahan","US naval officer whose 1890 book on sea power shaped naval strategy."],["Julian Corbett","British naval theorist who stressed controlling sea lanes over decisive battles."],["Halford Mackinder","British geographer who argued that controlling Eurasia's heartland mattered most."],["Nicholas Spykman","US strategist who stressed Eurasia's coastal rimland over its heartland."],["Giulio Douhet","Italian theorist who argued that strategic bombing could win wars."],["John Boyd","US Air Force pilot who devised the OODA loop: observe, orient, decide, act."],["Bernard Brodie","Early nuclear strategist who argued atomic weapons exist to prevent war."],["Thomas Schelling","Economist whose work on deterrence and bargaining won the 2005 Nobel Prize."],["Andrew Marshall","Ran the Pentagon's Office of Net Assessment for 42 years."],["Robert McNamara","US Defense Secretary 1961-68 who brought systems analysis to the Pentagon."],["Hyman Rickover","Admiral called the father of the nuclear Navy; ran its reactor program for decades."],["Dwight Eisenhower","As president he warned in 1961 of a military-industrial complex."],["George Marshall","US general and diplomat whose Marshall Plan aided Europe's recovery."],["George Kennan","US diplomat who proposed containing the Soviet Union in 1946-47."],["Henry Kissinger","US diplomat who opened relations with China and pursued detente with Moscow."],["Zbigniew Brzezinski","Carter's national security adviser; wrote The Grand Chessboard on Eurasia."],["Hans Morgenthau","Founder of classical realism in international relations."],["Kenneth Waltz","Scholar who developed structural realism, or neorealism."],["John Mearsheimer","Scholar of offensive realism; wrote The Tragedy of Great Power Politics."],["Joseph Nye","Harvard scholar who coined soft power and served in the Pentagon."],["Graham Allison","Harvard scholar who popularized the Thucydides Trap."],["Thucydides","Greek historian of the Peloponnesian War; source of the Thucydides Trap idea."],["Isoroku Yamamoto","Japanese admiral who planned the attack on Pearl Harbor."],["Sergei Gorshkov","Soviet admiral who built the Soviet navy into an ocean-going force."],["Wernher von Braun","German-American rocket engineer behind the V-2 and the Saturn V."],["Robert Oppenheimer","Led the Los Alamos laboratory that built the first atomic bombs."],["Shigeru Yoshida","Japan's postwar prime minister whose doctrine put the economy first under US protection."],["Shinzo Abe","Japan's longest-serving prime minister; reinterpreted Article 9 for limited collective self-defense."],["Deng Xiaoping","Launched China's reform and opening in 1978."],["Adam Smith","Wrote The Wealth of Nations in 1776, explaining the division of labor and trade."],["David Ricardo","Economist who formalized comparative advantage."],["John Maynard Keynes","Argued governments should support demand in slumps; shaped Bretton Woods."],["Milton Friedman","Monetarist economist who tied inflation to growth in the money supply."],["Friedrich Hayek","Austrian-born economist who stressed prices as information; Nobel 1974."],["Joseph Schumpeter","Economist who coined creative destruction for innovation upending old firms."],["Hyman Minsky","Economist whose theory says stability breeds risk-taking and then crises."],["Paul Volcker","Fed chair 1979-87 who broke US inflation with very high interest rates."],["Ben Bernanke","Fed chair 2006-14 during the financial crisis; scholar of the Great Depression."],["Mario Draghi","ECB president 2011-19 whose whatever it takes pledge calmed the euro crisis."],["Haruhiko Kuroda","Bank of Japan governor 2013-23 who ran massive easing and yield curve control."],["Kazuo Ueda","Bank of Japan governor since 2023, who has begun raising rates."]]
+[
+[
+"Carl von Clausewitz",
+"Prussian officer whose book On War treats war as a continuation of politics."
+],
+[
+"Sun Tzu",
+"Author traditionally credited with The Art of War, written in ancient China."
+],
+[
+"Alfred Thayer Mahan",
+"US naval officer whose 1890 book on sea power shaped naval strategy."
+],
+[
+"Julian Corbett",
+"British naval theorist who stressed controlling sea lanes over decisive battles."
+],
+[
+"Halford Mackinder",
+"British geographer who argued that controlling Eurasia's heartland mattered most."
+],
+[
+"Nicholas Spykman",
+"US strategist who stressed Eurasia's coastal rimland over its heartland."
+],
+[
+"Giulio Douhet",
+"Italian theorist who argued that strategic bombing could win wars."
+],
+[
+"John Boyd",
+"US Air Force pilot who devised the OODA loop: observe, orient, decide, act."
+],
+[
+"Bernard Brodie",
+"Early nuclear strategist who argued atomic weapons exist to prevent war."
+],
+[
+"Thomas Schelling",
+"Economist whose work on deterrence and bargaining won the 2005 Nobel Prize."
+],
+[
+"Andrew Marshall",
+"Ran the Pentagon's Office of Net Assessment for 42 years."
+],
+[
+"Robert McNamara",
+"US Defense Secretary 1961-68 who brought systems analysis to the Pentagon."
+],
+[
+"Hyman Rickover",
+"Admiral called the father of the nuclear Navy; ran its reactor program for decades."
+],
+[
+"Dwight Eisenhower",
+"As president he warned in 1961 of a military-industrial complex."
+],
+[
+"George Marshall",
+"US general and diplomat whose Marshall Plan aided Europe's recovery."
+],
+[
+"George Kennan",
+"US diplomat who proposed containing the Soviet Union in 1946-47."
+],
+[
+"Henry Kissinger",
+"US diplomat who opened relations with China and pursued detente with Moscow."
+],
+[
+"Zbigniew Brzezinski",
+"Carter's national security adviser; wrote The Grand Chessboard on Eurasia."
+],
+[
+"Hans Morgenthau",
+"Founder of classical realism in international relations."
+],
+[
+"Kenneth Waltz",
+"Scholar who developed structural realism, or neorealism."
+],
+[
+"John Mearsheimer",
+"Scholar of offensive realism; wrote The Tragedy of Great Power Politics."
+],
+[
+"Joseph Nye",
+"Harvard scholar who coined soft power and served in the Pentagon."
+],
+[
+"Graham Allison",
+"Harvard scholar who popularized the Thucydides Trap."
+],
+[
+"Thucydides",
+"Greek historian of the Peloponnesian War; source of the Thucydides Trap idea."
+],
+[
+"Isoroku Yamamoto",
+"Japanese admiral who planned the attack on Pearl Harbor."
+],
+[
+"Sergei Gorshkov",
+"Soviet admiral who built the Soviet navy into an ocean-going force."
+],
+[
+"Wernher von Braun",
+"German-American rocket engineer behind the V-2 and the Saturn V."
+],
+[
+"Robert Oppenheimer",
+"Led the Los Alamos laboratory that built the first atomic bombs."
+],
+[
+"Shigeru Yoshida",
+"Japan's postwar prime minister whose doctrine put the economy first under US protection."
+],
+[
+"Shinzo Abe",
+"Japan's longest-serving prime minister; reinterpreted Article 9 for limited collective self-defense."
+],
+[
+"Deng Xiaoping",
+"Launched China's reform and opening in 1978."
+],
+[
+"Adam Smith",
+"Wrote The Wealth of Nations in 1776, explaining the division of labor and trade."
+],
+[
+"David Ricardo",
+"Economist who formalized comparative advantage."
+],
+[
+"John Maynard Keynes",
+"Argued governments should support demand in slumps; shaped Bretton Woods."
+],
+[
+"Milton Friedman",
+"Monetarist economist who tied inflation to growth in the money supply."
+],
+[
+"Friedrich Hayek",
+"Austrian-born economist who stressed prices as information; Nobel 1974."
+],
+[
+"Joseph Schumpeter",
+"Economist who coined creative destruction for innovation upending old firms."
+],
+[
+"Hyman Minsky",
+"Economist whose theory says stability breeds risk-taking and then crises."
+],
+[
+"Paul Volcker",
+"Fed chair 1979-87 who broke US inflation with very high interest rates."
+],
+[
+"Ben Bernanke",
+"Fed chair 2006-14 during the financial crisis; scholar of the Great Depression."
+],
+[
+"Mario Draghi",
+"ECB president 2011-19 whose whatever it takes pledge calmed the euro crisis."
+],
+[
+"Haruhiko Kuroda",
+"Bank of Japan governor 2013-23 who ran massive easing and yield curve control."
+],
+[
+"Kazuo Ueda",
+"Bank of Japan governor since 2023, who has begun raising rates."
+],
+[
+"Niccolo Machiavelli",
+"Florentine author of The Prince, which treats politics as a practical craft of power."
+],
+[
+"Thomas Hobbes",
+"English philosopher who argued that without a strong state, life is a war of all against all."
+],
+[
+"Immanuel Kant",
+"German philosopher whose Perpetual Peace underlies the democratic peace idea."
+],
+[
+"Hugo Grotius",
+"Dutch jurist often called a founder of international law; defended freedom of the seas."
+],
+[
+"Otto von Bismarck",
+"Prussian chancellor who unified Germany in 1871 and built Europe's web of alliances."
+],
+[
+"Klemens von Metternich",
+"Austrian statesman who shaped the balance of power after Napoleon at Vienna in 1815."
+],
+[
+"E. H. Carr",
+"British historian whose The Twenty Years' Crisis criticized interwar idealism."
+],
+[
+"Hedley Bull",
+"Scholar who wrote The Anarchical Society on order among states."
+],
+[
+"Samuel Huntington",
+"Political scientist who wrote The Clash of Civilizations."
+],
+[
+"Francis Fukuyama",
+"Wrote The End of History, arguing liberal democracy may be the final form of government."
+],
+[
+"Robert Gilpin",
+"Political economist who argued that wars tend to follow shifts in power between states."
+],
+[
+"Charles Kindleberger",
+"Economist who argued a stable world economy needs a leader, as the US was after 1945."
+],
+[
+"Robert Keohane",
+"Scholar of institutions and cooperation; wrote After Hegemony."
+],
+[
+"Alexander Wendt",
+"Constructivist scholar behind the idea that anarchy is what states make of it."
+],
+[
+"Albert Wohlstetter",
+"Strategist whose 1959 essay showed that nuclear deterrence is fragile."
+],
+[
+"Herman Kahn",
+"Nuclear strategist who wrote On Thermonuclear War and explored escalation."
+],
+[
+"Curtis LeMay",
+"US Air Force general who led the 1945 bombing of Japan and later Strategic Air Command."
+],
+[
+"Billy Mitchell",
+"US airpower advocate court-martialed in 1925 for criticizing military leaders."
+],
+[
+"Hugh Trenchard",
+"Founder of the Royal Air Force and champion of strategic bombing."
+],
+[
+"Chester Nimitz",
+"US admiral who commanded the Pacific Fleet in World War II."
+],
+[
+"Douglas MacArthur",
+"US general who led the occupation of Japan from 1945 to 1951."
+],
+[
+"Matthew Perry",
+"US commodore whose 1853 arrival with warships pushed Japan to open to trade."
+],
+[
+"Nobusuke Kishi",
+"Japanese prime minister who revised the US-Japan Security Treaty in 1960; Shinzo Abe's grandfather."
+],
+[
+"Eisaku Sato",
+"Japanese prime minister who announced the three non-nuclear principles; Nobel Peace Prize 1974."
+],
+[
+"Yasuhiro Nakasone",
+"Japanese prime minister in the 1980s who deepened ties with Reagan and privatized state firms."
+],
+[
+"Fumio Kishida",
+"Japanese prime minister 2021-24 who launched the plan to double defense spending."
+],
+[
+"Sanae Takaichi",
+"Became Japan's prime minister in October 2025, the first woman to hold the post."
+],
+[
+"Mao Zedong",
+"Founded the People's Republic of China in 1949."
+],
+[
+"Xi Jinping",
+"China's top leader since 2012, heading the party, the state and the military commission."
+],
+[
+"Vladimir Putin",
+"Russia's leader since 2000 as president or prime minister; ordered the 2022 invasion of Ukraine."
+],
+[
+"Volodymyr Zelensky",
+"Ukraine's president since 2019."
+],
+[
+"Lee Kuan Yew",
+"Singapore's founding prime minister, known for pragmatic views on great powers."
+],
+[
+"Park Chung-hee",
+"South Korean president who drove rapid industrialization in the 1960s and 1970s."
+],
+[
+"Mikhail Gorbachev",
+"Last Soviet leader; his reforms and arms deals with Reagan helped end the Cold War."
+],
+[
+"Ronald Reagan",
+"US president 1981-89 who built up forces, pursued missile defense and signed the INF Treaty."
+],
+[
+"Harry Truman",
+"US president who ordered the atomic bombings, launched the Marshall Plan and joined NATO."
+],
+[
+"Richard Nixon",
+"US president who opened China in 1972 and ended the dollar's gold link in 1971."
+],
+[
+"Alan Greenspan",
+"Fed chair 1987-2006."
+],
+[
+"Janet Yellen",
+"First woman to chair the Fed (2014-18) and later US Treasury Secretary (2021-25)."
+],
+[
+"Jerome Powell",
+"Fed chair from 2018 who led the 2022-23 rate hikes against inflation."
+],
+[
+"Christine Lagarde",
+"European Central Bank president since 2019 and former head of the IMF."
+],
+[
+"Paul Krugman",
+"Economist who won the 2008 Nobel Prize for work on trade and geography."
+],
+[
+"Carmen Reinhart",
+"Economist who co-wrote This Time Is Different on financial crises."
+],
+[
+"Kenneth Rogoff",
+"Harvard economist and co-author of This Time Is Different."
+],
+[
+"Raghuram Rajan",
+"Economist and former Reserve Bank of India governor who warned of risks before 2008."
+],
+[
+"Richard Koo",
+"Economist who coined balance sheet recession from Japan's experience."
+],
+[
+"Irving Fisher",
+"Economist whose debt-deflation theory explains how falling prices deepen slumps."
+],
+[
+"Robert Mundell",
+"Nobel economist of currency areas and the impossible trinity of exchange-rate policy."
+],
+[
+"Alan Turing",
+"British mathematician who helped break Enigma and founded computer science."
+],
+[
+"Edward Teller",
+"Physicist who championed the hydrogen bomb and later missile defense."
+],
+[
+"Andrei Sakharov",
+"Soviet physicist behind the H-bomb who became a human-rights dissident."
+],
+[
+"Sergei Korolev",
+"Chief designer of the Soviet space program, behind Sputnik and Gagarin's flight."
+],
+[
+"Kelly Johnson",
+"Founder of Lockheed's Skunk Works, which built the U-2 and SR-71."
+],
+[
+"Elon Musk",
+"Founder of SpaceX and Tesla; Starlink made him a player in Ukraine's communications."
+],
+[
+"Palmer Luckey",
+"Founded Oculus, then the defense start-up Anduril in 2017."
+],
+[
+"Morris Chang",
+"Founder of TSMC, who created the pure foundry model in 1987."
+],
+[
+"Jensen Huang",
+"Co-founder and chief executive of Nvidia."
+],
+[
+"Masayoshi Son",
+"Founder of SoftBank and a major tech investor."
+]
+]

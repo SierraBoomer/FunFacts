@@ -1,1 +1,418 @@
-[["JDAM","Tail kit that makes an unguided bomb GPS-guided, accurate to about 5 m."],["JASSM","Stealthy US air-launched cruise missile; 370+ km, the ER version about 900 km."],["LRASM","Anti-ship missile derived from JASSM-ER that picks its own target."],["Tomahawk","US subsonic cruise missile launched from ships and subs, over 1,600 km; Japan is buying it."],["Type 12 SSM","Japan's truck-launched anti-ship missile; an upgraded version reaches much farther."],["Harpoon","Subsonic anti-ship missile used by many navies since the 1970s."],["Naval Strike Missile","Norwegian stealthy anti-ship missile, also bought by the US Navy and Marines."],["Storm Shadow","Anglo-French air-launched cruise missile supplied to Ukraine."],["SM-3","Ship-launched interceptor that hits ballistic missiles in space."],["SM-6","Navy missile for aircraft, cruise and ballistic missiles; about $4M each."],["THAAD","High-altitude US interceptor that destroys ballistic missiles by impact."],["Patriot","US air-defense system; PAC-3 missiles destroy missiles by direct impact."],["Iron Dome","Israeli short-range system that intercepts rockets and shells."],["Arrow 3","Israeli-US interceptor that hits long-range ballistic missiles above the atmosphere."],["S-400","Russian long-range air-defense system that engages aircraft and missiles."],["NASAMS","Norwegian-US medium-range air defense firing AMRAAMs; used by Ukraine."],["IRIS-T SLM","German medium-range air defense system supplied to Ukraine."],["SAMP/T","Franco-Italian long-range air defense, also sent to Ukraine."],["Stinger","US shoulder-fired anti-aircraft missile."],["Javelin","US fire-and-forget anti-tank missile that dives onto a tank's thin top armor."],["NLAW","British-Swedish light anti-tank weapon widely used by Ukraine in 2022."],["HIMARS","Truck-mounted US rocket launcher firing GMLRS rockets about 70 km."],["GMLRS","GPS-guided rocket for HIMARS and M270 launchers; range about 70 km."],["ATACMS","US Army ballistic missile, up to 300 km range, fired from HIMARS."],["PrSM","Precision Strike Missile: the Army's longer-range successor to ATACMS."],["M777","Light 155 mm towed howitzer used by the US, Canada, Australia and Ukraine."],["155 mm shell","NATO-standard artillery round; stockpile depth became a key issue in Ukraine."],["Switchblade","Small US loitering munition launched from a tube and steered to a target."],["Shahed-136","Iranian-designed one-way attack drone that Russia has launched in large numbers."],["Loitering munition","Drone that circles an area, then dives onto a target; a kamikaze drone."],["FPV drone","First-person-view drone flown through goggles; cheap and heavily used in Ukraine."],["Kinzhal","Russian air-launched ballistic missile described as hypersonic."],["Zircon","Russian ship-launched hypersonic cruise missile."],["Avangard","Russian hypersonic glide vehicle carried on an ICBM."],["DF-17","Chinese medium-range missile carrying a hypersonic glide vehicle."],["DF-21D","Chinese anti-ship ballistic missile aimed at carriers, range about 1,500 km."],["DF-26","Chinese missile with about 4,000 km range, able to reach Guam."],["DF-41","Chinese road-mobile ICBM that can carry several warheads."],["Dark Eagle","US Army hypersonic missile (LRHW) with a glide body."],["Minuteman III","US land-based ICBM in service since the 1970s; Sentinel will replace it."],["Sentinel","US program to replace Minuteman III missiles and their silos."],["Trident II D5","US and UK submarine-launched ballistic missile."],["B61","US thermonuclear gravity bomb; the B61-12 is guided with selectable yield."],["MIRV","One missile carrying several warheads aimed at separate targets."],["AMRAAM","US radar-guided air-to-air missile that fires beyond visual range."],["AIM-9X Sidewinder","Heat-seeking short-range air-to-air missile."],["Meteor","European long-range air-to-air missile with a ramjet motor."],["AESA radar","Radar with many small transmit-receive modules that steers its beam electronically."],["AN/SPY-6","Navy's newest ship radar, far more sensitive than the SPY-1 it replaces."],["Aegis","US Navy combat system built around phased-array radar; Japan and Korea also use it."],["Aegis Ashore","Land-based Aegis missile-defense site; Japan cancelled its planned sites in 2020."],["Link 16","Secure NATO-standard data link sharing tracks between jets, ships and ground units."],["Towed array sonar","Long hydrophone cable trailed behind a ship or submarine to hear distant targets."],["Over-the-horizon radar","Radar that bounces signals off the ionosphere to see past the horizon."],["Electronic warfare","Jamming or deceiving enemy radar and communications."],["SIGINT","Intelligence from intercepted signals such as communications and radar."],["Phalanx CIWS","Rapid-fire 20 mm ship gun that shoots down incoming missiles at close range."],["Naval mine","Cheap explosive that can close a strait or port; clearing mines is slow."],["ASAT weapon","Weapon that destroys or disables satellites, including missiles and jammers."],["Iron Beam","Israeli laser air defense that costs little per shot."],["Counter-drone","Systems that detect and defeat unmanned aircraft with jammers, guns or lasers."],["Ballistic missile","Rocket-boosted missile that arcs through space, then falls on its target."],["Cruise missile","Jet-powered missile that flies low and level to its target."],["Hypersonic","Faster than Mach 5, about five times the speed of sound."],["Mach","Speed relative to sound; Mach 1 is about 1,225 km/h at sea level."],["CEP","Circular error probable: the radius within which half of a weapon's hits land."],["Precision-guided munition","Weapon steered to its target by GPS, laser or imagery."],["Vertical launch system","Cells on a ship that fire missiles of many types straight up."],["GBU-39 SDB","Small glide bomb of 113 kg; one jet can carry many."],["Massive Ordnance Penetrator","13,600 kg US bomb built to destroy deeply buried bunkers."]]
+[
+[
+"JDAM",
+"Tail kit that makes an unguided bomb GPS-guided, accurate to about 5 m."
+],
+[
+"JASSM",
+"Stealthy US air-launched cruise missile; 370+ km, the ER version about 900 km."
+],
+[
+"LRASM",
+"Anti-ship missile derived from JASSM-ER that picks its own target."
+],
+[
+"Tomahawk",
+"US subsonic cruise missile launched from ships and subs, over 1,600 km; Japan is buying it."
+],
+[
+"Type 12 SSM",
+"Japan's truck-launched anti-ship missile; an upgraded version reaches much farther."
+],
+[
+"Harpoon",
+"Subsonic anti-ship missile used by many navies since the 1970s."
+],
+[
+"Naval Strike Missile",
+"Norwegian stealthy anti-ship missile, also bought by the US Navy and Marines."
+],
+[
+"Storm Shadow",
+"Anglo-French air-launched cruise missile supplied to Ukraine."
+],
+[
+"SM-3",
+"Ship-launched interceptor that hits ballistic missiles in space."
+],
+[
+"SM-6",
+"Navy missile for aircraft, cruise and ballistic missiles; about $4M each."
+],
+[
+"THAAD",
+"High-altitude US interceptor that destroys ballistic missiles by impact."
+],
+[
+"Patriot",
+"US air-defense system; PAC-3 missiles destroy missiles by direct impact."
+],
+[
+"Iron Dome",
+"Israeli short-range system that intercepts rockets and shells."
+],
+[
+"Arrow 3",
+"Israeli-US interceptor that hits long-range ballistic missiles above the atmosphere."
+],
+[
+"S-400",
+"Russian long-range air-defense system that engages aircraft and missiles."
+],
+[
+"NASAMS",
+"Norwegian-US medium-range air defense firing AMRAAMs; used by Ukraine."
+],
+[
+"IRIS-T SLM",
+"German medium-range air defense system supplied to Ukraine."
+],
+[
+"SAMP/T",
+"Franco-Italian long-range air defense, also sent to Ukraine."
+],
+[
+"Stinger",
+"US shoulder-fired anti-aircraft missile."
+],
+[
+"Javelin",
+"US fire-and-forget anti-tank missile that dives onto a tank's thin top armor."
+],
+[
+"NLAW",
+"British-Swedish light anti-tank weapon widely used by Ukraine in 2022."
+],
+[
+"HIMARS",
+"Truck-mounted US rocket launcher firing GMLRS rockets about 70 km."
+],
+[
+"GMLRS",
+"GPS-guided rocket for HIMARS and M270 launchers; range about 70 km."
+],
+[
+"ATACMS",
+"US Army ballistic missile, up to 300 km range, fired from HIMARS."
+],
+[
+"PrSM",
+"Precision Strike Missile: the Army's longer-range successor to ATACMS."
+],
+[
+"M777",
+"Light 155 mm towed howitzer used by the US, Canada, Australia and Ukraine."
+],
+[
+"155 mm shell",
+"NATO-standard artillery round; stockpile depth became a key issue in Ukraine."
+],
+[
+"Switchblade",
+"Small US loitering munition launched from a tube and steered to a target."
+],
+[
+"Shahed-136",
+"Iranian-designed one-way attack drone that Russia has launched in large numbers."
+],
+[
+"Loitering munition",
+"Drone that circles an area, then dives onto a target; a kamikaze drone."
+],
+[
+"FPV drone",
+"First-person-view drone flown through goggles; cheap and heavily used in Ukraine."
+],
+[
+"Kinzhal",
+"Russian air-launched ballistic missile described as hypersonic."
+],
+[
+"Zircon",
+"Russian ship-launched hypersonic cruise missile."
+],
+[
+"Avangard",
+"Russian hypersonic glide vehicle carried on an ICBM."
+],
+[
+"DF-17",
+"Chinese medium-range missile carrying a hypersonic glide vehicle."
+],
+[
+"DF-21D",
+"Chinese anti-ship ballistic missile aimed at carriers, range about 1,500 km."
+],
+[
+"DF-26",
+"Chinese missile with about 4,000 km range, able to reach Guam."
+],
+[
+"DF-41",
+"Chinese road-mobile ICBM that can carry several warheads."
+],
+[
+"Dark Eagle",
+"US Army hypersonic missile (LRHW) with a glide body."
+],
+[
+"Minuteman III",
+"US land-based ICBM in service since the 1970s; Sentinel will replace it."
+],
+[
+"Sentinel",
+"US program to replace Minuteman III missiles and their silos."
+],
+[
+"Trident II D5",
+"US and UK submarine-launched ballistic missile."
+],
+[
+"B61",
+"US thermonuclear gravity bomb; the B61-12 is guided with selectable yield."
+],
+[
+"MIRV",
+"One missile carrying several warheads aimed at separate targets."
+],
+[
+"AMRAAM",
+"US radar-guided air-to-air missile that fires beyond visual range."
+],
+[
+"AIM-9X Sidewinder",
+"Heat-seeking short-range air-to-air missile."
+],
+[
+"Meteor",
+"European long-range air-to-air missile with a ramjet motor."
+],
+[
+"AESA radar",
+"Radar with many small transmit-receive modules that steers its beam electronically."
+],
+[
+"AN/SPY-6",
+"Navy's newest ship radar, far more sensitive than the SPY-1 it replaces."
+],
+[
+"Aegis",
+"US Navy combat system built around phased-array radar; Japan and Korea also use it."
+],
+[
+"Aegis Ashore",
+"Land-based Aegis missile-defense site; Japan cancelled its planned sites in 2020."
+],
+[
+"Link 16",
+"Secure NATO-standard data link sharing tracks between jets, ships and ground units."
+],
+[
+"Towed array sonar",
+"Long hydrophone cable trailed behind a ship or submarine to hear distant targets."
+],
+[
+"Over-the-horizon radar",
+"Radar that bounces signals off the ionosphere to see past the horizon."
+],
+[
+"Electronic warfare",
+"Jamming or deceiving enemy radar and communications."
+],
+[
+"SIGINT",
+"Intelligence from intercepted signals such as communications and radar."
+],
+[
+"Phalanx CIWS",
+"Rapid-fire 20 mm ship gun that shoots down incoming missiles at close range."
+],
+[
+"Naval mine",
+"Cheap explosive that can close a strait or port; clearing mines is slow."
+],
+[
+"ASAT weapon",
+"Weapon that destroys or disables satellites, including missiles and jammers."
+],
+[
+"Iron Beam",
+"Israeli laser air defense that costs little per shot."
+],
+[
+"Counter-drone",
+"Systems that detect and defeat unmanned aircraft with jammers, guns or lasers."
+],
+[
+"Ballistic missile",
+"Rocket-boosted missile that arcs through space, then falls on its target."
+],
+[
+"Cruise missile",
+"Jet-powered missile that flies low and level to its target."
+],
+[
+"Hypersonic",
+"Faster than Mach 5, about five times the speed of sound."
+],
+[
+"Mach",
+"Speed relative to sound; Mach 1 is about 1,225 km/h at sea level."
+],
+[
+"CEP",
+"Circular error probable: the radius within which half of a weapon's hits land."
+],
+[
+"Precision-guided munition",
+"Weapon steered to its target by GPS, laser or imagery."
+],
+[
+"Vertical launch system",
+"Cells on a ship that fire missiles of many types straight up."
+],
+[
+"GBU-39 SDB",
+"Small glide bomb of 113 kg; one jet can carry many."
+],
+[
+"Massive Ordnance Penetrator",
+"13,600 kg US bomb built to destroy deeply buried bunkers."
+],
+[
+"Brimstone",
+"British anti-tank missile also used from drones and ground launchers."
+],
+[
+"Spike",
+"Israeli family of anti-tank missiles used by many European armies."
+],
+[
+"Hellfire",
+"Laser-guided missile launched from helicopters and drones such as the MQ-9."
+],
+[
+"GBU-12 Paveway",
+"Laser-guided bomb family that made precision strikes routine from the 1970s."
+],
+[
+"Excalibur",
+"GPS-guided 155 mm artillery shell that lands within meters of its target."
+],
+[
+"APKWS",
+"Kit that turns unguided 70 mm rockets into laser-guided missiles, used against drones."
+],
+[
+"Coyote",
+"Raytheon's small interceptor drone used against other drones."
+],
+[
+"ESSM",
+"Evolved Sea Sparrow Missile: ship self-defense missile used by Japan and NATO navies."
+],
+[
+"RAM",
+"Rolling Airframe Missile: short-range missile for ship defense."
+],
+[
+"CAMM",
+"Common Anti-air Modular Missile: British short-range missile family, also called Sea Ceptor."
+],
+[
+"Aster 30",
+"European missile used in the SAMP/T air-defense system."
+],
+[
+"PAC-3 MSE",
+"Patriot hit-to-kill interceptor with a larger motor for longer reach; built by Lockheed Martin."
+],
+[
+"David's Sling",
+"Israeli medium-range interceptor between Iron Dome and Arrow."
+],
+[
+"Mk 48 torpedo",
+"Heavy torpedo carried by US submarines."
+],
+[
+"Type 03 Chu-SAM",
+"Japan's medium-range surface-to-air missile system."
+],
+[
+"Typhon",
+"US ground launcher for SM-6 and Tomahawk missiles, sent to the Philippines and Japan for exercises."
+],
+[
+"Joint Strike Missile",
+"Norwegian air-launched cousin of the Naval Strike Missile that fits inside the F-35."
+],
+[
+"Taurus KEPD 350",
+"German-Swedish air-launched cruise missile long debated for Ukraine."
+],
+[
+"Oreshnik",
+"Russian intermediate-range ballistic missile first used in Ukraine in November 2024."
+],
+[
+"Iskander",
+"Russian short-range ballistic missile that can maneuver in flight."
+],
+[
+"Kalibr",
+"Russian family of cruise missiles launched from ships and submarines."
+],
+[
+"Sarmat",
+"Russian heavy liquid-fuel ICBM under development."
+],
+[
+"Hwasong-17",
+"North Korea's large liquid-fuel ICBM, first launched in 2022."
+],
+[
+"HQ-9",
+"Chinese long-range surface-to-air missile system."
+],
+[
+"PL-15",
+"Chinese long-range radar-guided air-to-air missile."
+],
+[
+"BrahMos",
+"Indian-Russian supersonic cruise missile."
+],
+[
+"Agni-V",
+"Indian long-range ballistic missile with a range of more than 5,000 km."
+],
+[
+"K9 Thunder",
+"South Korean 155 mm self-propelled howitzer exported widely."
+],
+[
+"Chunmoo",
+"South Korean multiple rocket launcher exported to Poland."
+],
+[
+"Caesar",
+"French truck-mounted 155 mm howitzer."
+],
+[
+"PzH 2000",
+"German self-propelled howitzer sent to Ukraine."
+],
+[
+"Bradley",
+"US infantry fighting vehicle sent to Ukraine."
+],
+[
+"Harop",
+"Israeli loitering munition used by Azerbaijan in 2020."
+],
+[
+"Lancet",
+"Russian loitering munition widely used against Ukrainian equipment."
+]
+]

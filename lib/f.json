@@ -1,1 +1,350 @@
-[["Lockheed Martin","Largest US defense contractor; makes the F-35, PAC-3, JASSM, HIMARS and THAAD."],["RTX","Formerly Raytheon Technologies; makes Patriot, SM-6, Tomahawk, AMRAAM and Pratt & Whitney engines."],["Boeing Defense","Builds the F-15EX, F/A-18, KC-46 and P-8, plus satellites."],["Northrop Grumman","Builds the B-21 bomber, the Sentinel ICBM, the E-2D and the Global Hawk."],["General Dynamics","Makes Abrams tanks, Virginia-class submarines through Electric Boat, and Gulfstream jets."],["L3Harris","US maker of communications, sensors, space systems and rocket motors."],["Huntington Ingalls","Largest US military shipbuilder; builds carriers, submarines and amphibious ships."],["BAE Systems","UK's largest defense firm; Astute submarines, Type 26 frigates and Typhoon parts."],["Rolls-Royce","Engine maker whose reactors power the Royal Navy's nuclear submarines."],["Leonardo","Italian group making helicopters, radars and electronics."],["Thales","French group in radars, avionics, missiles and electronics, partly state-owned."],["Airbus","European aerospace group: A400M, Eurofighter share, helicopters and satellites."],["Dassault Aviation","French maker of the Rafale fighter."],["Rheinmetall","German maker of tank guns, ammunition and Boxer vehicles; big in 155 mm shells."],["KNDS","Franco-German maker of Leopard 2 and Leclerc tanks and Caesar howitzers."],["MBDA","European missile maker owned by Airbus, BAE and Leonardo."],["Saab","Swedish firm making Gripen jets, submarines, radars and missiles."],["Kongsberg","Norwegian firm behind the Naval Strike Missile and NASAMS."],["Hanwha Aerospace","South Korean maker of K9 howitzers and rocket engines."],["Korea Aerospace Industries","KAI builds the T-50 trainer and KF-21 fighter."],["Mitsubishi Heavy Industries","Japan's largest defense contractor: ships, fighters, tanks and missiles."],["Kawasaki Heavy Industries","Japanese maker of submarines, P-1 patrol aircraft and C-2 transports."],["NEC","Japanese electronics firm supplying radars and communications to the Self-Defense Forces."],["Elbit Systems","Israeli maker of drones, munitions and electronic systems."],["Rafael","Israeli state-owned developer of Iron Dome and Trophy."],["Israel Aerospace Industries","Israeli state-owned maker of Arrow interceptors and drones."],["Hindustan Aeronautics","India's state aerospace company making Tejas fighters and helicopters."],["Almaz-Antey","Russian state maker of the S-300 and S-400 air-defense systems."],["Rostec","Russian state conglomerate that owns much of the defense industry."],["United Aircraft Corporation","Russian state group behind Sukhoi, MiG and Ilyushin."],["AVIC","Chinese state aerospace group behind the J-20 and other military aircraft."],["CASC","China Aerospace Science and Technology Corporation: makes rockets and missiles."],["CSSC","China State Shipbuilding Corporation, builder of most Chinese warships."],["Anduril","US defense start-up building autonomous systems and drones; founded by Palmer Luckey."],["Palantir","US software firm whose data tools are used by militaries and governments."],["SpaceX","Launch company that also supplies Starlink and Starshield to the US military."],["Helsing","Munich-based European defense AI company."],["Baykar","Turkish maker of Bayraktar drones."],["Pratt & Whitney","RTX engine maker; builds the F135 for the F-35."],["AeroVironment","US maker of Switchblade and Puma drones."]]
+[
+[
+"Lockheed Martin",
+"Largest US defense contractor; makes the F-35, PAC-3, JASSM, HIMARS and THAAD."
+],
+[
+"RTX",
+"Formerly Raytheon Technologies; makes Patriot, SM-6, Tomahawk, AMRAAM and Pratt & Whitney engines."
+],
+[
+"Boeing Defense",
+"Builds the F-15EX, F/A-18, KC-46 and P-8, plus satellites."
+],
+[
+"Northrop Grumman",
+"Builds the B-21 bomber, the Sentinel ICBM, the E-2D and the Global Hawk."
+],
+[
+"General Dynamics",
+"Makes Abrams tanks, Virginia-class submarines through Electric Boat, and Gulfstream jets."
+],
+[
+"L3Harris",
+"US maker of communications, sensors, space systems and rocket motors."
+],
+[
+"Huntington Ingalls",
+"Largest US military shipbuilder; builds carriers, submarines and amphibious ships."
+],
+[
+"BAE Systems",
+"UK's largest defense firm; Astute submarines, Type 26 frigates and Typhoon parts."
+],
+[
+"Rolls-Royce",
+"Engine maker whose reactors power the Royal Navy's nuclear submarines."
+],
+[
+"Leonardo",
+"Italian group making helicopters, radars and electronics."
+],
+[
+"Thales",
+"French group in radars, avionics, missiles and electronics, partly state-owned."
+],
+[
+"Airbus",
+"European aerospace group: A400M, Eurofighter share, helicopters and satellites."
+],
+[
+"Dassault Aviation",
+"French maker of the Rafale fighter."
+],
+[
+"Rheinmetall",
+"German maker of tank guns, ammunition and Boxer vehicles; big in 155 mm shells."
+],
+[
+"KNDS",
+"Franco-German maker of Leopard 2 and Leclerc tanks and Caesar howitzers."
+],
+[
+"MBDA",
+"European missile maker owned by Airbus, BAE and Leonardo."
+],
+[
+"Saab",
+"Swedish firm making Gripen jets, submarines, radars and missiles."
+],
+[
+"Kongsberg",
+"Norwegian firm behind the Naval Strike Missile and NASAMS."
+],
+[
+"Hanwha Aerospace",
+"South Korean maker of K9 howitzers and rocket engines."
+],
+[
+"Korea Aerospace Industries",
+"KAI builds the T-50 trainer and KF-21 fighter."
+],
+[
+"Mitsubishi Heavy Industries",
+"Japan's largest defense contractor: ships, fighters, tanks and missiles."
+],
+[
+"Kawasaki Heavy Industries",
+"Japanese maker of submarines, P-1 patrol aircraft and C-2 transports."
+],
+[
+"NEC",
+"Japanese electronics firm supplying radars and communications to the Self-Defense Forces."
+],
+[
+"Elbit Systems",
+"Israeli maker of drones, munitions and electronic systems."
+],
+[
+"Rafael",
+"Israeli state-owned developer of Iron Dome and Trophy."
+],
+[
+"Israel Aerospace Industries",
+"Israeli state-owned maker of Arrow interceptors and drones."
+],
+[
+"Hindustan Aeronautics",
+"India's state aerospace company making Tejas fighters and helicopters."
+],
+[
+"Almaz-Antey",
+"Russian state maker of the S-300 and S-400 air-defense systems."
+],
+[
+"Rostec",
+"Russian state conglomerate that owns much of the defense industry."
+],
+[
+"United Aircraft Corporation",
+"Russian state group behind Sukhoi, MiG and Ilyushin."
+],
+[
+"AVIC",
+"Chinese state aerospace group behind the J-20 and other military aircraft."
+],
+[
+"CASC",
+"China Aerospace Science and Technology Corporation: makes rockets and missiles."
+],
+[
+"CSSC",
+"China State Shipbuilding Corporation, builder of most Chinese warships."
+],
+[
+"Anduril",
+"US defense start-up building autonomous systems and drones; founded by Palmer Luckey."
+],
+[
+"Palantir",
+"US software firm whose data tools are used by militaries and governments."
+],
+[
+"SpaceX",
+"Launch company that also supplies Starlink and Starshield to the US military."
+],
+[
+"Helsing",
+"Munich-based European defense AI company."
+],
+[
+"Baykar",
+"Turkish maker of Bayraktar drones."
+],
+[
+"Pratt & Whitney",
+"RTX engine maker; builds the F135 for the F-35."
+],
+[
+"AeroVironment",
+"US maker of Switchblade and Puma drones."
+],
+[
+"Leidos",
+"US contractor in defense, intelligence and government IT services."
+],
+[
+"Booz Allen Hamilton",
+"US consulting firm that earns most of its revenue from federal work, notably intelligence and cyber."
+],
+[
+"SAIC",
+"Science Applications International Corporation: US government IT and systems integration."
+],
+[
+"CACI",
+"US contractor focused on intelligence, cyber and electronic warfare support."
+],
+[
+"GE Aerospace",
+"Jet-engine maker, independent of GE since 2024; its engines power many fighters and airliners."
+],
+[
+"Honeywell Aerospace",
+"Supplies avionics, auxiliary power units and engines for military and civil aircraft."
+],
+[
+"Textron",
+"US conglomerate that owns Bell helicopters and Cessna."
+],
+[
+"Bell",
+"Textron unit that builds helicopters and, with Boeing, the V-22 Osprey."
+],
+[
+"Sikorsky",
+"Lockheed Martin subsidiary that builds the Black Hawk helicopter."
+],
+[
+"BWX Technologies",
+"Builds nuclear reactors for US Navy submarines and carriers."
+],
+[
+"Safran",
+"French engine and aerospace group; its M88 engine powers the Rafale."
+],
+[
+"MTU Aero Engines",
+"German engine maker and partner in the Eurojet group that builds the Eurofighter's engine."
+],
+[
+"Naval Group",
+"French naval shipbuilder behind the Barracuda submarines; lost Australia's 2021 submarine deal."
+],
+[
+"Navantia",
+"Spanish state shipbuilder of frigates and the Australian Hobart-class destroyers."
+],
+[
+"Fincantieri",
+"Italian shipbuilder of warships and cruise liners; owns a US yard in Wisconsin."
+],
+[
+"TKMS",
+"ThyssenKrupp Marine Systems: German maker of Type 212 and other conventional submarines."
+],
+[
+"Mitsubishi Electric",
+"Japanese electronics group that makes radars and missile guidance systems."
+],
+[
+"IHI",
+"Japanese heavy-industry firm that builds jet engines and rocket parts."
+],
+[
+"Hyundai Rotem",
+"South Korean maker of K2 tanks and rail vehicles."
+],
+[
+"LIG Nex1",
+"South Korean maker of missiles, radars and sonar."
+],
+[
+"ASELSAN",
+"Turkish defense electronics firm known for radars and air-defense systems."
+],
+[
+"Turkish Aerospace",
+"Builds the KAAN fighter and the Anka drone."
+],
+[
+"Embraer",
+"Brazilian aircraft maker whose C-390 transport has won NATO-member orders."
+],
+[
+"Norinco",
+"Chinese state arms maker of vehicles, artillery and munitions."
+],
+[
+"Sukhoi",
+"Russian design bureau behind the Su-27 family and the Su-57; part of UAC."
+],
+[
+"Shield AI",
+"US firm that makes the V-BAT drone and Hivemind autonomy software."
+],
+[
+"Saronic",
+"US start-up building autonomous surface vessels for the Navy."
+],
+[
+"Epirus",
+"US maker of high-power microwave weapons meant to disable drone swarms."
+],
+[
+"Rocket Lab",
+"US-New Zealand launch company that builds the Electron and Neutron rockets."
+],
+[
+"Blue Origin",
+"Jeff Bezos's space company; builds the New Glenn rocket."
+],
+[
+"United Launch Alliance",
+"Boeing and Lockheed joint venture that launches US national-security satellites."
+],
+[
+"Scale AI",
+"US data-labeling company with growing defense AI contracts."
+],
+[
+"Planet Labs",
+"Commercial satellite-imagery firm whose pictures are widely used in conflict reporting."
+],
+[
+"Nvidia",
+"US fabless chip designer whose GPUs dominate AI training; export controls limit sales to China."
+],
+[
+"ASML",
+"Dutch maker of the only EUV lithography machines, central to chip export controls."
+],
+[
+"Samsung Electronics",
+"South Korean chip and electronics giant; a leader in memory chips and a major foundry."
+],
+[
+"SoftBank",
+"Japanese conglomerate and tech investor led by Masayoshi Son; major owner of Arm."
+],
+[
+"Arm",
+"British chip-design firm whose architecture runs most smartphones."
+],
+[
+"Intel",
+"US chipmaker rebuilding its factory business; the US government took a stake in 2025."
+],
+[
+"BlackRock",
+"World's largest asset manager and sponsor of the iShares ETFs."
+],
+[
+"Gazprom",
+"Russian state gas giant whose pipeline exports to Europe collapsed after 2022."
+],
+[
+"Rosneft",
+"Russian state oil company under Western sanctions."
+],
+[
+"Maersk",
+"Danish shipping line whose rerouting around Africa showed the cost of Red Sea risks."
+],
+[
+"COSCO",
+"Chinese state shipping group with port stakes worldwide, including Piraeus."
+],
+[
+"Huawei",
+"Chinese telecom and phone maker restricted by US export controls and security concerns."
+],
+[
+"DJI",
+"Chinese maker that dominates the world's commercial drone market."
+],
+[
+"Toyota",
+"Japan's largest automaker and the anchor of a deep domestic supplier network."
+]
+]

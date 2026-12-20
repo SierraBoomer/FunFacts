@@ -1,1 +1,202 @@
-[["Arleigh Burke class","US Navy Aegis destroyers; more than 70 built."],["Zumwalt class","US stealth destroyers with an angular hull; only three built."],["Gerald R. Ford class","Newest US nuclear carriers, with electromagnetic catapults."],["Nimitz class","US nuclear carriers commissioned from 1975; ten were built."],["Virginia class","US nuclear attack submarines, central to the AUKUS plan."],["Columbia class","Next US ballistic-missile submarines, replacing the Ohio class."],["Ohio class","US submarines carrying ballistic or cruise missiles, in service since the 1980s."],["Dreadnought class","UK's next ballistic-missile submarines."],["Astute class","UK nuclear attack submarines."],["SSN-AUKUS","Planned submarine pairing a UK design with US systems, for the UK and Australia."],["Type 26 frigate","UK anti-submarine frigate; Canada and Australia chose versions of it."],["Mogami class","Japan's compact stealthy multirole frigates; Australia chose an upgraded version."],["Izumo class","Japan's largest warships, helicopter carriers modified to fly F-35B jets."],["Taigei class","Japan's newest diesel-electric submarines, with lithium-ion batteries."],["Soryu class","Japanese diesel-electric submarines with air-independent propulsion."],["Atago and Maya classes","Japan's Aegis destroyers equipped for ballistic-missile defense."],["Fujian","China's third carrier, the first with electromagnetic catapults."],["Liaoning","China's first aircraft carrier, rebuilt from a Soviet-era hull."],["Shandong","China's first carrier built in China."],["Type 055 destroyer","Large Chinese destroyer, among the most heavily armed surface ships."],["Type 094 Jin class","Chinese ballistic-missile submarines."],["Admiral Kuznetsov","Russia's only aircraft carrier, long under repair."],["Moskva","Russian Black Sea Fleet flagship sunk in April 2022."],["Queen Elizabeth class","Royal Navy's two large carriers: Queen Elizabeth and Prince of Wales."],["Charles de Gaulle","France's only nuclear-powered aircraft carrier."],["Littoral combat ship","US Navy shallow-water warship; the program had cost and reliability problems."],["Coast guard cutter","Armed patrol vessel; China's large cutters patrol disputed islands."],["Amphibious assault ship","Ship carrying Marines, helicopters and landing craft; a small carrier."],["Carrier strike group","A carrier with escorts: a cruiser, destroyers and often a submarine."],["Hull codes (DDG, SSN)","Ship-type letters: DDG destroyer, SSN attack submarine, CVN nuclear carrier."],["SSBN","Nuclear-powered ballistic-missile submarine, the sea leg of nuclear deterrence."],["SSN","Nuclear-powered attack submarine that hunts ships and other submarines."],["Air-independent propulsion","Lets a conventional submarine stay submerged much longer."],["Shadow fleet","Aging tankers with obscure ownership used to move sanctioned oil."],["Flag of convenience","Registering a ship in a country with light rules, such as Panama or Liberia."],["VLCC","Very large crude carrier: a tanker holding about 2 million barrels."],["LNG carrier","Ship carrying natural gas chilled to about minus 160 C into liquid."],["Capesize","Bulk carrier too big for the Suez or Panama canals, hauling ore and coal."]]
+[
+[
+"Arleigh Burke class",
+"US Navy Aegis destroyers; more than 70 built."
+],
+[
+"Zumwalt class",
+"US stealth destroyers with an angular hull; only three built."
+],
+[
+"Gerald R. Ford class",
+"Newest US nuclear carriers, with electromagnetic catapults."
+],
+[
+"Nimitz class",
+"US nuclear carriers commissioned from 1975; ten were built."
+],
+[
+"Virginia class",
+"US nuclear attack submarines, central to the AUKUS plan."
+],
+[
+"Columbia class",
+"Next US ballistic-missile submarines, replacing the Ohio class."
+],
+[
+"Ohio class",
+"US submarines carrying ballistic or cruise missiles, in service since the 1980s."
+],
+[
+"Dreadnought class",
+"UK's next ballistic-missile submarines."
+],
+[
+"Astute class",
+"UK nuclear attack submarines."
+],
+[
+"SSN-AUKUS",
+"Planned submarine pairing a UK design with US systems, for the UK and Australia."
+],
+[
+"Type 26 frigate",
+"UK anti-submarine frigate; Canada and Australia chose versions of it."
+],
+[
+"Mogami class",
+"Japan's compact stealthy multirole frigates; Australia chose an upgraded version."
+],
+[
+"Izumo class",
+"Japan's largest warships, helicopter carriers modified to fly F-35B jets."
+],
+[
+"Taigei class",
+"Japan's newest diesel-electric submarines, with lithium-ion batteries."
+],
+[
+"Soryu class",
+"Japanese diesel-electric submarines with air-independent propulsion."
+],
+[
+"Atago and Maya classes",
+"Japan's Aegis destroyers equipped for ballistic-missile defense."
+],
+[
+"Fujian",
+"China's third carrier, the first with electromagnetic catapults."
+],
+[
+"Liaoning",
+"China's first aircraft carrier, rebuilt from a Soviet-era hull."
+],
+[
+"Shandong",
+"China's first carrier built in China."
+],
+[
+"Type 055 destroyer",
+"Large Chinese destroyer, among the most heavily armed surface ships."
+],
+[
+"Type 094 Jin class",
+"Chinese ballistic-missile submarines."
+],
+[
+"Admiral Kuznetsov",
+"Russia's only aircraft carrier, long under repair."
+],
+[
+"Moskva",
+"Russian Black Sea Fleet flagship sunk in April 2022."
+],
+[
+"Queen Elizabeth class",
+"Royal Navy's two large carriers: Queen Elizabeth and Prince of Wales."
+],
+[
+"Charles de Gaulle",
+"France's only nuclear-powered aircraft carrier."
+],
+[
+"Littoral combat ship",
+"US Navy shallow-water warship; the program had cost and reliability problems."
+],
+[
+"Coast guard cutter",
+"Armed patrol vessel; China's large cutters patrol disputed islands."
+],
+[
+"Amphibious assault ship",
+"Ship carrying Marines, helicopters and landing craft; a small carrier."
+],
+[
+"Carrier strike group",
+"A carrier with escorts: a cruiser, destroyers and often a submarine."
+],
+[
+"Hull codes (DDG, SSN)",
+"Ship-type letters: DDG destroyer, SSN attack submarine, CVN nuclear carrier."
+],
+[
+"SSBN",
+"Nuclear-powered ballistic-missile submarine, the sea leg of nuclear deterrence."
+],
+[
+"SSN",
+"Nuclear-powered attack submarine that hunts ships and other submarines."
+],
+[
+"Air-independent propulsion",
+"Lets a conventional submarine stay submerged much longer."
+],
+[
+"Shadow fleet",
+"Aging tankers with obscure ownership used to move sanctioned oil."
+],
+[
+"Flag of convenience",
+"Registering a ship in a country with light rules, such as Panama or Liberia."
+],
+[
+"VLCC",
+"Very large crude carrier: a tanker holding about 2 million barrels."
+],
+[
+"LNG carrier",
+"Ship carrying natural gas chilled to about minus 160 C into liquid."
+],
+[
+"Capesize",
+"Bulk carrier too big for the Suez or Panama canals, hauling ore and coal."
+],
+[
+"Kongo class",
+"Japan's first Aegis destroyers, in service since 1993."
+],
+[
+"Hyuga class",
+"Japanese helicopter destroyers with a through deck, like small carriers."
+],
+[
+"Type 054A",
+"China's main escort frigate, built in large numbers."
+],
+[
+"Type 075",
+"Chinese amphibious assault ship that carries helicopters and landing craft."
+],
+[
+"Sejong the Great class",
+"South Korean Aegis destroyers."
+],
+[
+"Seawolf class",
+"US fast attack submarines of the 1990s; only three were built."
+],
+[
+"Los Angeles class",
+"Backbone of the US attack submarine fleet for decades; 62 were built."
+],
+[
+"Borei class",
+"Russian nuclear ballistic-missile submarines."
+],
+[
+"Yasen class",
+"Russian nuclear attack submarines that carry cruise missiles."
+],
+[
+"Kilo class",
+"Russian diesel-electric submarines exported widely."
+],
+[
+"Barracuda class",
+"French nuclear attack submarines, also called the Suffren class."
+],
+[
+"Container ship",
+"Vessel carrying standard 20-foot and 40-foot boxes; moves most manufactured goods."
+]
+]

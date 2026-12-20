@@ -1,1 +1,238 @@
-[["F-35 Lightning II","Lockheed Martin stealth fighter flown by the US, Japan, UK and many allies."],["F-22 Raptor","US air-superiority stealth fighter, never exported."],["F-15EX","Boeing's new-build F-15 with a very large weapons load."],["F-16 Fighting Falcon","Light multirole fighter flown by about 25 countries; supplied to Ukraine."],["F/A-18 Super Hornet","Boeing carrier fighter, backbone of US Navy air wings."],["B-21 Raider","Northrop Grumman stealth bomber entering US Air Force service."],["B-52 Stratofortress","Boeing bomber flying since the 1950s and planned to serve into the 2050s."],["B-2 Spirit","Stealth bomber for nuclear or conventional bombs; a fleet of about 20."],["KC-46 Pegasus","Boeing aerial tanker that refuels jets in flight."],["E-2D Hawkeye","Carrier-based radar aircraft that spots threats; Japan operates it."],["E-3 Sentry (AWACS)","Airborne radar plane that directs fighters over a wide area."],["P-8 Poseidon","Boeing sub-hunting patrol aircraft based on the 737."],["V-22 Osprey","Tiltrotor that takes off like a helicopter and flies like a plane; Japan operates it."],["Su-57","Russia's stealth fighter, built in small numbers."],["J-20","China's stealth fighter, in service since 2017."],["J-35","Chinese twin-engine stealth fighter with a carrier version in development."],["Tu-95 Bear","Russian turboprop bomber flying since the 1950s."],["Eurofighter Typhoon","Twin-engine fighter built by the UK, Germany, Italy and Spain."],["Rafale","French Dassault twin-engine fighter exported to India, Egypt and others."],["Gripen","Saab light fighter designed for low operating cost."],["KF-21 Boramae","South Korea's homegrown fighter, developed with Indonesia."],["GCAP","UK-Japan-Italy program for a sixth-generation fighter, aimed at about 2035."],["FCAS","Franco-German-Spanish future air combat system; its fighter is politically contested."],["F-2","Japan's Mitsubishi-built fighter derived from the F-16."],["M1 Abrams","US main battle tank with a 120 mm gun."],["Leopard 2","German main battle tank used by many European armies; sent to Ukraine."],["Type 10","Japan's modern main battle tank, built by Mitsubishi Heavy Industries."],["Bayraktar TB2","Turkish armed drone whose use in Ukraine and Karabakh drew wide attention."],["MQ-9 Reaper","US armed drone with long endurance for surveillance and strikes."],["RQ-4 Global Hawk","High-altitude US surveillance drone with very long endurance."],["MQ-25 Stingray","Navy drone tanker that refuels fighters from carriers."],["CCA drone wingmen","Collaborative Combat Aircraft: US Air Force program for cheaper drones flying with crewed jets."],["Stealth aircraft","Aircraft shaped and coated to scatter radar; not invisible."],["Aerial refueling","Passing fuel between aircraft in flight; tankers limit range."],["Air superiority","Control of the air strong enough that your forces face little opposition."]]
+[
+[
+"F-35 Lightning II",
+"Lockheed Martin stealth fighter flown by the US, Japan, UK and many allies."
+],
+[
+"F-22 Raptor",
+"US air-superiority stealth fighter, never exported."
+],
+[
+"F-15EX",
+"Boeing's new-build F-15 with a very large weapons load."
+],
+[
+"F-16 Fighting Falcon",
+"Light multirole fighter flown by about 25 countries; supplied to Ukraine."
+],
+[
+"F/A-18 Super Hornet",
+"Boeing carrier fighter, backbone of US Navy air wings."
+],
+[
+"B-21 Raider",
+"Northrop Grumman stealth bomber entering US Air Force service."
+],
+[
+"B-52 Stratofortress",
+"Boeing bomber flying since the 1950s and planned to serve into the 2050s."
+],
+[
+"B-2 Spirit",
+"Stealth bomber for nuclear or conventional bombs; a fleet of about 20."
+],
+[
+"KC-46 Pegasus",
+"Boeing aerial tanker that refuels jets in flight."
+],
+[
+"E-2D Hawkeye",
+"Carrier-based radar aircraft that spots threats; Japan operates it."
+],
+[
+"E-3 Sentry (AWACS)",
+"Airborne radar plane that directs fighters over a wide area."
+],
+[
+"P-8 Poseidon",
+"Boeing sub-hunting patrol aircraft based on the 737."
+],
+[
+"V-22 Osprey",
+"Tiltrotor that takes off like a helicopter and flies like a plane; Japan operates it."
+],
+[
+"Su-57",
+"Russia's stealth fighter, built in small numbers."
+],
+[
+"J-20",
+"China's stealth fighter, in service since 2017."
+],
+[
+"J-35",
+"Chinese twin-engine stealth fighter with a carrier version in development."
+],
+[
+"Tu-95 Bear",
+"Russian turboprop bomber flying since the 1950s."
+],
+[
+"Eurofighter Typhoon",
+"Twin-engine fighter built by the UK, Germany, Italy and Spain."
+],
+[
+"Rafale",
+"French Dassault twin-engine fighter exported to India, Egypt and others."
+],
+[
+"Gripen",
+"Saab light fighter designed for low operating cost."
+],
+[
+"KF-21 Boramae",
+"South Korea's homegrown fighter, developed with Indonesia."
+],
+[
+"GCAP",
+"UK-Japan-Italy program for a sixth-generation fighter, aimed at about 2035."
+],
+[
+"FCAS",
+"Franco-German-Spanish future air combat system; its fighter is politically contested."
+],
+[
+"F-2",
+"Japan's Mitsubishi-built fighter derived from the F-16."
+],
+[
+"M1 Abrams",
+"US main battle tank with a 120 mm gun."
+],
+[
+"Leopard 2",
+"German main battle tank used by many European armies; sent to Ukraine."
+],
+[
+"Type 10",
+"Japan's modern main battle tank, built by Mitsubishi Heavy Industries."
+],
+[
+"Bayraktar TB2",
+"Turkish armed drone whose use in Ukraine and Karabakh drew wide attention."
+],
+[
+"MQ-9 Reaper",
+"US armed drone with long endurance for surveillance and strikes."
+],
+[
+"RQ-4 Global Hawk",
+"High-altitude US surveillance drone with very long endurance."
+],
+[
+"MQ-25 Stingray",
+"Navy drone tanker that refuels fighters from carriers."
+],
+[
+"CCA drone wingmen",
+"Collaborative Combat Aircraft: US Air Force program for cheaper drones flying with crewed jets."
+],
+[
+"Stealth aircraft",
+"Aircraft shaped and coated to scatter radar; not invisible."
+],
+[
+"Aerial refueling",
+"Passing fuel between aircraft in flight; tankers limit range."
+],
+[
+"Air superiority",
+"Control of the air strong enough that your forces face little opposition."
+],
+[
+"A-10 Thunderbolt II",
+"US close-support jet built around a 30 mm cannon."
+],
+[
+"F-15J",
+"Japan's air-defense fighter, built under license by Mitsubishi."
+],
+[
+"F-35B",
+"Short-takeoff and vertical-landing F-35 that Japan will fly from its Izumo-class ships."
+],
+[
+"C-130 Hercules",
+"US-built turboprop transport flying since the 1950s."
+],
+[
+"C-17 Globemaster III",
+"US heavy airlifter that carries tanks and helicopters."
+],
+[
+"C-2",
+"Kawasaki jet transport of Japan's Air Self-Defense Force."
+],
+[
+"P-1",
+"Kawasaki maritime patrol aircraft of Japan's navy."
+],
+[
+"SR-71 Blackbird",
+"Lockheed reconnaissance jet that cruised above Mach 3."
+],
+[
+"U-2",
+"High-altitude spy plane flying since 1955."
+],
+[
+"B-1B Lancer",
+"US swing-wing supersonic bomber."
+],
+[
+"KC-135 Stratotanker",
+"US aerial tanker from the 1950s, still in service."
+],
+[
+"Airbus A400M",
+"European four-engine turboprop transport."
+],
+[
+"AH-64 Apache",
+"US attack helicopter flown by many allies, Japan included."
+],
+[
+"UH-60 Black Hawk",
+"US utility helicopter built by Sikorsky."
+],
+[
+"CH-47 Chinook",
+"Heavy-lift tandem-rotor helicopter."
+],
+[
+"MQ-4C Triton",
+"Navy high-altitude maritime surveillance drone."
+],
+[
+"XQ-58 Valkyrie",
+"Kratos jet drone used to test the Collaborative Combat Aircraft idea."
+],
+[
+"F-47",
+"Boeing's sixth-generation fighter, chosen in 2025 for the US Air Force's Next Generation Air Dominance program."
+],
+[
+"F/A-XX",
+"Planned US Navy sixth-generation carrier fighter."
+],
+[
+"H-6",
+"Chinese bomber derived from the Soviet Tu-16."
+],
+[
+"J-15",
+"Chinese carrier-based fighter derived from the Su-33."
+],
+[
+"Y-20",
+"Chinese heavy transport aircraft."
+],
+[
+"KAAN",
+"Turkish fifth-generation fighter whose prototype first flew in 2024."
+],
+[
+"Tejas",
+"India's light fighter built by HAL."
+]
+]

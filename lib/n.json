@@ -1,1 +1,222 @@
-[["Akashi Kaikyo Bridge","Japan's suspension bridge with the longest central span in the world: 1,991 m, opened 1998."],["Seikan Tunnel","54 km rail tunnel under the Tsugaru Strait linking Honshu and Hokkaido, opened 1988."],["Channel Tunnel","50 km rail tunnel under the English Channel, opened 1994; crews met under the sea."],["Gotthard Base Tunnel","57 km Swiss rail tunnel under the Alps, the world's longest, opened 2016."],["Panama Canal locks","Steps of locks lift ships about 26 m to Gatun Lake; the canal opened in 1914."],["Hoover Dam","1936 concrete dam on the Colorado River, poured in blocks cooled by embedded pipes."],["Three Gorges Dam","Yangtze dam in China and the world's largest power station, about 22 GW."],["Delta Works","Dutch dams and storm-surge barriers built after the deadly 1953 North Sea flood."],["Afsluitdijk","32 km Dutch dam that closed off the Zuiderzee inlet in 1932."],["Burj Khalifa","828 m tower in Dubai, opened 2010; its Y-shaped plan helps resist wind."],["Millau Viaduct","French cable-stayed bridge whose masts reach 343 m, higher than the Eiffel Tower."],["Tacoma Narrows Bridge","US bridge that twisted apart in wind in 1940, teaching engineers aerodynamics."],["Hong Kong-Zhuhai-Macau Bridge","55 km sea crossing with an undersea tunnel section, opened in 2018."],["Kansai Airport","Osaka airport on an artificial island, opened 1994; it has sunk more than planned."],["Tokyo Skytree","634 m tower whose central concrete shaft damps sway, an idea borrowed from pagodas."],["Shinkansen","Japan's high-speed rail since 1964, known for punctuality and a strong safety record."],["Kobe earthquake","1995 quake that killed over 6,400 and led Japan to tighten seismic building codes."],["Interstate Highway System","US road network authorized in 1956, about 48,000 miles with national design standards."],["Roman concrete","Volcanic-ash mix that has lasted 2,000 years in Roman harbors and domes."],["Suspension bridge","Deck hung from cables draped over towers; suits the longest spans."],["Cable-stayed bridge","Deck held by cables running straight from towers; common for medium spans."],["Truss","Triangulated frame whose members carry only pushing or pulling forces."],["Reinforced concrete","Concrete with embedded steel bars: concrete resists squeezing, steel resists stretching."],["Prestressed concrete","Concrete squeezed by tensioned steel so it resists cracking under load."],["Pile foundation","Long columns driven deep to carry a building's weight to firm soil or rock."],["Caisson","Watertight chamber sunk to build foundations underwater."],["Tunnel boring machine","Rotating cutter that digs a tunnel and lines it with concrete segments as it goes."],["Seismic isolation","Bearings that decouple a building from ground shaking; widely used in Japan."],["Tuned mass damper","Heavy weight that swings against sway; Taipei 101 has one of 660 tonnes."],["Levee","Raised bank that holds back river floods; failures drowned much of New Orleans in 2005."],["Factor of safety","Margin by which a structure's strength exceeds the load it should carry."]]
+[
+[
+"Akashi Kaikyo Bridge",
+"Japan's suspension bridge with the longest central span in the world: 1,991 m, opened 1998."
+],
+[
+"Seikan Tunnel",
+"54 km rail tunnel under the Tsugaru Strait linking Honshu and Hokkaido, opened 1988."
+],
+[
+"Channel Tunnel",
+"50 km rail tunnel under the English Channel, opened 1994; crews met under the sea."
+],
+[
+"Gotthard Base Tunnel",
+"57 km Swiss rail tunnel under the Alps, the world's longest, opened 2016."
+],
+[
+"Panama Canal locks",
+"Steps of locks lift ships about 26 m to Gatun Lake; the canal opened in 1914."
+],
+[
+"Hoover Dam",
+"1936 concrete dam on the Colorado River, poured in blocks cooled by embedded pipes."
+],
+[
+"Three Gorges Dam",
+"Yangtze dam in China and the world's largest power station, about 22 GW."
+],
+[
+"Delta Works",
+"Dutch dams and storm-surge barriers built after the deadly 1953 North Sea flood."
+],
+[
+"Afsluitdijk",
+"32 km Dutch dam that closed off the Zuiderzee inlet in 1932."
+],
+[
+"Burj Khalifa",
+"828 m tower in Dubai, opened 2010; its Y-shaped plan helps resist wind."
+],
+[
+"Millau Viaduct",
+"French cable-stayed bridge whose masts reach 343 m, higher than the Eiffel Tower."
+],
+[
+"Tacoma Narrows Bridge",
+"US bridge that twisted apart in wind in 1940, teaching engineers aerodynamics."
+],
+[
+"Hong Kong-Zhuhai-Macau Bridge",
+"55 km sea crossing with an undersea tunnel section, opened in 2018."
+],
+[
+"Kansai Airport",
+"Osaka airport on an artificial island, opened 1994; it has sunk more than planned."
+],
+[
+"Tokyo Skytree",
+"634 m tower whose central concrete shaft damps sway, an idea borrowed from pagodas."
+],
+[
+"Shinkansen",
+"Japan's high-speed rail since 1964, known for punctuality and a strong safety record."
+],
+[
+"Kobe earthquake",
+"1995 quake that killed over 6,400 and led Japan to tighten seismic building codes."
+],
+[
+"Interstate Highway System",
+"US road network authorized in 1956, about 48,000 miles with national design standards."
+],
+[
+"Roman concrete",
+"Volcanic-ash mix that has lasted 2,000 years in Roman harbors and domes."
+],
+[
+"Suspension bridge",
+"Deck hung from cables draped over towers; suits the longest spans."
+],
+[
+"Cable-stayed bridge",
+"Deck held by cables running straight from towers; common for medium spans."
+],
+[
+"Truss",
+"Triangulated frame whose members carry only pushing or pulling forces."
+],
+[
+"Reinforced concrete",
+"Concrete with embedded steel bars: concrete resists squeezing, steel resists stretching."
+],
+[
+"Prestressed concrete",
+"Concrete squeezed by tensioned steel so it resists cracking under load."
+],
+[
+"Pile foundation",
+"Long columns driven deep to carry a building's weight to firm soil or rock."
+],
+[
+"Caisson",
+"Watertight chamber sunk to build foundations underwater."
+],
+[
+"Tunnel boring machine",
+"Rotating cutter that digs a tunnel and lines it with concrete segments as it goes."
+],
+[
+"Seismic isolation",
+"Bearings that decouple a building from ground shaking; widely used in Japan."
+],
+[
+"Tuned mass damper",
+"Heavy weight that swings against sway; Taipei 101 has one of 660 tonnes."
+],
+[
+"Levee",
+"Raised bank that holds back river floods; failures drowned much of New Orleans in 2005."
+],
+[
+"Factor of safety",
+"Margin by which a structure's strength exceeds the load it should carry."
+],
+[
+"Itaipu Dam",
+"Brazil-Paraguay dam that supplies large shares of both countries' electricity."
+],
+[
+"Grand Coulee Dam",
+"Washington State dam finished in 1942; the largest US power plant."
+],
+[
+"Aswan High Dam",
+"1970 Nile dam that created Lake Nasser."
+],
+[
+"Transcontinental railroad",
+"1869 US rail link that joined the east and west coasts."
+],
+[
+"Erie Canal",
+"1825 New York canal that opened the Midwest to trade."
+],
+[
+"Trans-Siberian Railway",
+"Russia's rail line of about 9,000 km from Moscow to Vladivostok."
+],
+[
+"Maglev",
+"Magnetically levitated train; Japan's SCMaglev reached 603 km/h in 2015."
+],
+[
+"Chuo Shinkansen",
+"Japan's maglev line under construction from Tokyo toward Nagoya and Osaka."
+],
+[
+"Apollo program",
+"US program that landed astronauts on the Moon between 1969 and 1972."
+],
+[
+"Saturn V",
+"NASA's 110 m Moon rocket, flown from 1967 to 1973."
+],
+[
+"Falcon 9",
+"SpaceX's partly reusable rocket that flies most US launches."
+],
+[
+"Starship",
+"SpaceX's fully reusable launch system under development."
+],
+[
+"International Space Station",
+"Orbiting laboratory run by the US, Russia, Europe, Japan and Canada, crewed continuously since 2000."
+],
+[
+"Large Hadron Collider",
+"27 km CERN particle accelerator that found the Higgs boson in 2012."
+],
+[
+"Tokamak",
+"Doughnut-shaped fusion device that confines hot plasma with magnets."
+],
+[
+"ITER",
+"International fusion project in France, delayed and over budget."
+],
+[
+"Small modular reactor",
+"Factory-built nuclear reactor of modest size meant to cut cost and construction time."
+],
+[
+"Lithium-ion battery",
+"Rechargeable battery behind phones and electric cars; won the 2019 Nobel Prize in Chemistry."
+],
+[
+"EUV lithography",
+"Chipmaking with extreme ultraviolet light, supplied only by ASML."
+],
+[
+"Moore's law",
+"Observation that the number of transistors per chip doubles about every two years."
+],
+[
+"GPU",
+"Graphics processor that does many calculations in parallel; central to AI training."
+],
+[
+"Large language model",
+"AI system trained on text to predict and generate language."
+],
+[
+"Quantum computing",
+"Computers that use qubits; promising but still experimental."
+],
+[
+"5G",
+"Fifth-generation mobile networks, where Huawei's role became a security dispute."
+]
+]

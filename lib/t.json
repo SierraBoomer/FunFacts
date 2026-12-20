@@ -1,1 +1,210 @@
-[["Article 5","NATO's pledge that an attack on one member is an attack on all."],["Article 9","Japan's constitutional clause renouncing war as a sovereign right."],["US-Japan Security Treaty","1960 treaty: the US defends Japan and Japan hosts US bases."],["Taiwan Relations Act","1979 US law governing unofficial relations and arms sales to Taiwan."],["One China policy","US stance that acknowledges but does not endorse Beijing's position on Taiwan."],["Treaty of San Francisco","1951 treaty that ended the Allied occupation of Japan."],["Truman Doctrine","1947 US pledge to support countries resisting communism."],["Monroe Doctrine","1823 US warning against European colonization in the Americas."],["Yoshida Doctrine","Postwar Japanese choice to focus on the economy and rely on US security."],["Mutual assured destruction","Both sides can destroy each other, so neither starts a nuclear war."],["No first use","Pledge not to use nuclear weapons first; China makes it, the US does not."],["Nuclear triad","Land missiles, submarines and bombers: three nuclear delivery legs."],["Second-strike capability","Ability to retaliate after absorbing a nuclear attack."],["Launch on warning","Firing missiles after detecting an attack but before it lands."],["Golden Dome","US plan for layered missile defense, including space-based interceptors."],["NPT","1968 Non-Proliferation Treaty: nuclear states disarm eventually, others forgo weapons."],["INF Treaty","1987 US-Soviet ban on land-based missiles of 500 to 5,500 km; the US left in 2019."],["MTCR","Missile Technology Control Regime: voluntary limits on exports of long-range missiles and drones."],["Wassenaar Arrangement","Export-control regime for conventional arms and dual-use goods."],["Montreux Convention","1936 treaty giving Turkey control of the Turkish Straits."],["UNCLOS","UN Convention on the Law of the Sea, setting territorial seas and economic zones."],["Exclusive economic zone","Waters up to 200 nautical miles from shore where a state controls resources."],["FONOP","Freedom of navigation operation: a naval transit that challenges claims seen as excessive."],["2016 arbitral ruling","Tribunal ruling rejecting China's historic claims in the South China Sea; China rejects it."],["Nine-dash line","China's map line enclosing most of the South China Sea."],["Budapest Memorandum","1994 assurances to Ukraine when it gave up Soviet nuclear weapons."],["Minsk agreements","2014-15 ceasefire deals for eastern Ukraine that never held."],["Helsinki Final Act","1975 East-West accord on borders and human rights."],["Warsaw Pact","Soviet-led military alliance, 1955 to 1991."],["Bretton Woods system","1944 order built on fixed exchange rates, the IMF and the dollar-gold link."],["Plaza Accord","1985 deal to weaken the dollar, often linked to Japan's bubble."],["Thucydides Trap","Risk of war when a rising power threatens an established one."],["Security dilemma","One state's defensive buildup alarms neighbors, who arm in response."],["Balance of power","States counter a rising power by arming and allying."],["Collective defense","An attack on one ally counts as an attack on all."],["Extended deterrence","A nuclear power pledges to defend an ally."],["Containment","US Cold War strategy of blocking Soviet expansion."],["Gray-zone tactics","Coercion below the threshold of war, such as coast guard pressure and cyberattacks."],["Hybrid warfare","Mix of military force, sabotage, cyberattacks and disinformation."],["Escalation ladder","Steps by which a conflict can intensify toward all-out war."],["Offset strategy","US effort to gain a technological edge that offsets a rival's numbers."],["Anti-access/area denial","Layered missiles and sensors that make entering a zone costly."],["Network-centric warfare","Idea that linking sensors and shooters gives decisive advantage."],["OODA loop","Boyd's cycle of observe, orient, decide and act; the faster side gains advantage."],["Hedging (diplomacy)","Pursuing ties with rival powers at once to avoid committing to either."],["Strategic ambiguity","Deliberately not saying whether or how a state would respond to an attack."],["Soft power","Influence through attraction, culture and values rather than force."],["Economic statecraft","Use of trade, sanctions, aid and investment to pursue foreign policy goals."],["Friend-shoring","Moving supply chains to allied countries to reduce risk."],["Decoupling","Reducing economic and technological dependence on a rival such as China."],["De-risking","Reducing exposure to a rival's supply chains without a full break."]]
+[
+[
+"Article 5",
+"NATO's pledge that an attack on one member is an attack on all."
+],
+[
+"Article 9",
+"Japan's constitutional clause renouncing war as a sovereign right."
+],
+[
+"US-Japan Security Treaty",
+"1960 treaty: the US defends Japan and Japan hosts US bases."
+],
+[
+"Taiwan Relations Act",
+"1979 US law governing unofficial relations and arms sales to Taiwan."
+],
+[
+"One China policy",
+"US stance that acknowledges but does not endorse Beijing's position on Taiwan."
+],
+[
+"Treaty of San Francisco",
+"1951 treaty that ended the Allied occupation of Japan."
+],
+[
+"Truman Doctrine",
+"1947 US pledge to support countries resisting communism."
+],
+[
+"Monroe Doctrine",
+"1823 US warning against European colonization in the Americas."
+],
+[
+"Yoshida Doctrine",
+"Postwar Japanese choice to focus on the economy and rely on US security."
+],
+[
+"Mutual assured destruction",
+"Both sides can destroy each other, so neither starts a nuclear war."
+],
+[
+"No first use",
+"Pledge not to use nuclear weapons first; China makes it, the US does not."
+],
+[
+"Nuclear triad",
+"Land missiles, submarines and bombers: three nuclear delivery legs."
+],
+[
+"Second-strike capability",
+"Ability to retaliate after absorbing a nuclear attack."
+],
+[
+"Launch on warning",
+"Firing missiles after detecting an attack but before it lands."
+],
+[
+"Golden Dome",
+"US plan for layered missile defense, including space-based interceptors."
+],
+[
+"NPT",
+"1968 Non-Proliferation Treaty: nuclear states disarm eventually, others forgo weapons."
+],
+[
+"INF Treaty",
+"1987 US-Soviet ban on land-based missiles of 500 to 5,500 km; the US left in 2019."
+],
+[
+"MTCR",
+"Missile Technology Control Regime: voluntary limits on exports of long-range missiles and drones."
+],
+[
+"Wassenaar Arrangement",
+"Export-control regime for conventional arms and dual-use goods."
+],
+[
+"Montreux Convention",
+"1936 treaty giving Turkey control of the Turkish Straits."
+],
+[
+"UNCLOS",
+"UN Convention on the Law of the Sea, setting territorial seas and economic zones."
+],
+[
+"Exclusive economic zone",
+"Waters up to 200 nautical miles from shore where a state controls resources."
+],
+[
+"FONOP",
+"Freedom of navigation operation: a naval transit that challenges claims seen as excessive."
+],
+[
+"2016 arbitral ruling",
+"Tribunal ruling rejecting China's historic claims in the South China Sea; China rejects it."
+],
+[
+"Nine-dash line",
+"China's map line enclosing most of the South China Sea."
+],
+[
+"Budapest Memorandum",
+"1994 assurances to Ukraine when it gave up Soviet nuclear weapons."
+],
+[
+"Minsk agreements",
+"2014-15 ceasefire deals for eastern Ukraine that never held."
+],
+[
+"Helsinki Final Act",
+"1975 East-West accord on borders and human rights."
+],
+[
+"Warsaw Pact",
+"Soviet-led military alliance, 1955 to 1991."
+],
+[
+"Bretton Woods system",
+"1944 order built on fixed exchange rates, the IMF and the dollar-gold link."
+],
+[
+"Plaza Accord",
+"1985 deal to weaken the dollar, often linked to Japan's bubble."
+],
+[
+"Thucydides Trap",
+"Risk of war when a rising power threatens an established one."
+],
+[
+"Security dilemma",
+"One state's defensive buildup alarms neighbors, who arm in response."
+],
+[
+"Balance of power",
+"States counter a rising power by arming and allying."
+],
+[
+"Collective defense",
+"An attack on one ally counts as an attack on all."
+],
+[
+"Extended deterrence",
+"A nuclear power pledges to defend an ally."
+],
+[
+"Containment",
+"US Cold War strategy of blocking Soviet expansion."
+],
+[
+"Gray-zone tactics",
+"Coercion below the threshold of war, such as coast guard pressure and cyberattacks."
+],
+[
+"Hybrid warfare",
+"Mix of military force, sabotage, cyberattacks and disinformation."
+],
+[
+"Escalation ladder",
+"Steps by which a conflict can intensify toward all-out war."
+],
+[
+"Offset strategy",
+"US effort to gain a technological edge that offsets a rival's numbers."
+],
+[
+"Anti-access/area denial",
+"Layered missiles and sensors that make entering a zone costly."
+],
+[
+"Network-centric warfare",
+"Idea that linking sensors and shooters gives decisive advantage."
+],
+[
+"OODA loop",
+"Boyd's cycle of observe, orient, decide and act; the faster side gains advantage."
+],
+[
+"Hedging (diplomacy)",
+"Pursuing ties with rival powers at once to avoid committing to either."
+],
+[
+"Strategic ambiguity",
+"Deliberately not saying whether or how a state would respond to an attack."
+],
+[
+"Soft power",
+"Influence through attraction, culture and values rather than force."
+],
+[
+"Economic statecraft",
+"Use of trade, sanctions, aid and investment to pursue foreign policy goals."
+],
+[
+"Friend-shoring",
+"Moving supply chains to allied countries to reduce risk."
+],
+[
+"Decoupling",
+"Reducing economic and technological dependence on a rival such as China."
+],
+[
+"De-risking",
+"Reducing exposure to a rival's supply chains without a full break."
+],
+[
+"Replicator",
+"Pentagon initiative launched in 2023 to field large numbers of cheap autonomous systems quickly."
+]
+]

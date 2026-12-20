@@ -1,1 +1,198 @@
-[["Foreign Military Sales","US government sells weapons to allies and handles the contract for them."],["Direct commercial sale","A company sells arms to a foreign buyer directly under a US export license."],["LOA","Letter of offer and acceptance: the contract a foreign buyer signs in a Foreign Military Sale."],["Offset","Requirement that a seller invest in or buy from the buyer's country as part of an arms deal."],["Co-production","Partner builds part of a weapon, sharing jobs and know-how."],["Licensed production","Buyer builds a foreign design at home under license, as Japan did with the F-15."],["Technology transfer","Sharing know-how with a partner as part of a deal."],["Memorandum of understanding","Nonbinding framework agreement that comes before a firm contract."],["Cost-plus contract","Government reimburses costs plus a fee, shifting risk to the buyer."],["Fixed-price contract","Seller agrees a set price and bears any overruns."],["IDIQ contract","Indefinite delivery, indefinite quantity: an umbrella contract for orders over time."],["Multiyear procurement","Contract covering several years of production to cut unit costs."],["Sole-source contract","Contract awarded without competition, justified when only one supplier exists."],["Other transaction authority","Flexible US contracting tool that skips many standard acquisition rules."],["Program of record","Formally approved, funded US defense acquisition program."],["Valley of death","Gap where promising prototypes lack funding to become production programs."],["Low-rate initial production","First small production batch that tests manufacturing before full volume."],["NDAA","National Defense Authorization Act: annual US law setting Pentagon policy and spending limits."],["Continuing resolution","Stopgap US law funding the government at prior levels and blocking new programs."],["Supplemental appropriation","Extra emergency funding, as for aid to Ukraine."],["Drawdown authority","Lets the US president send weapons from existing stock to partners quickly."],["Foreign Military Financing","US grants and loans that partners use to buy American arms."],["Lend-Lease","1941 US program supplying Allied nations with war materiel."],["Marshall Plan","US aid for Europe's recovery after 1945, running 1948 to 1951."],["Status of Forces Agreement","Treaty setting legal rules for foreign troops in a host country."],["Host-nation support","Money and services a host provides for visiting troops; Japan pays billions yearly."],["ACSA","Acquisition and Cross-Servicing Agreement: lets partners swap fuel, supplies and services."],["GSOMIA","Agreement allowing two governments to share classified military intelligence."],["Export license","Government permit required to sell weapons or sensitive technology abroad."],["ITAR","US rules controlling the export of defense items and technical data."],["End-use certificate","Buyer's pledge about where an arms export will be used and that it will not be resold."],["Japan arms export rules","Three Principles on Defense Equipment Transfer, loosened in 2014, govern exports and co-development."],["Leveraged buyout","Buying a company mostly with borrowed money secured against its assets."],["Joint venture","Two firms create a shared company for a project; common in defense bids."],["Teaming agreement","Contractors agree to bid together as prime and subcontractor."],["Prime vs subcontractor","The prime holds the government contract; subcontractors supply parts and services."],["The Last Supper","1993 Pentagon dinner that pushed defense firms to consolidate."],["SDN list","US Treasury list of sanctioned people and companies."],["Secondary sanctions","Penalties on third-country firms that deal with a sanctioned target."],["Price cap","A ceiling on what buyers pay for oil carried on Western shipping or insurance."],["Tariff","A tax on imported goods."],["Free trade agreement","Pact removing most tariffs among members, such as CPTPP and RCEP."],["Currency swap line","Central bank lends its currency to another, as the Fed does with the BOJ."],["Debt restructuring","Renegotiating a borrower's debt terms to avoid default."],["Take-private","Investors buy all of a listed company's shares and delist it."],["SPAC","Blank-check company that lists first, then merges with a private firm."],["IPO","Initial public offering: a company's first sale of shares to the public."],["Spin-off","A parent turns a division into a separately listed company."],["Golden share","Special share giving a government veto rights over a company's key decisions."]]
+[
+[
+"Foreign Military Sales",
+"US government sells weapons to allies and handles the contract for them."
+],
+[
+"Direct commercial sale",
+"A company sells arms to a foreign buyer directly under a US export license."
+],
+[
+"LOA",
+"Letter of offer and acceptance: the contract a foreign buyer signs in a Foreign Military Sale."
+],
+[
+"Offset",
+"Requirement that a seller invest in or buy from the buyer's country as part of an arms deal."
+],
+[
+"Co-production",
+"Partner builds part of a weapon, sharing jobs and know-how."
+],
+[
+"Licensed production",
+"Buyer builds a foreign design at home under license, as Japan did with the F-15."
+],
+[
+"Technology transfer",
+"Sharing know-how with a partner as part of a deal."
+],
+[
+"Memorandum of understanding",
+"Nonbinding framework agreement that comes before a firm contract."
+],
+[
+"Cost-plus contract",
+"Government reimburses costs plus a fee, shifting risk to the buyer."
+],
+[
+"Fixed-price contract",
+"Seller agrees a set price and bears any overruns."
+],
+[
+"IDIQ contract",
+"Indefinite delivery, indefinite quantity: an umbrella contract for orders over time."
+],
+[
+"Multiyear procurement",
+"Contract covering several years of production to cut unit costs."
+],
+[
+"Sole-source contract",
+"Contract awarded without competition, justified when only one supplier exists."
+],
+[
+"Other transaction authority",
+"Flexible US contracting tool that skips many standard acquisition rules."
+],
+[
+"Program of record",
+"Formally approved, funded US defense acquisition program."
+],
+[
+"Valley of death",
+"Gap where promising prototypes lack funding to become production programs."
+],
+[
+"Low-rate initial production",
+"First small production batch that tests manufacturing before full volume."
+],
+[
+"NDAA",
+"National Defense Authorization Act: annual US law setting Pentagon policy and spending limits."
+],
+[
+"Continuing resolution",
+"Stopgap US law funding the government at prior levels and blocking new programs."
+],
+[
+"Supplemental appropriation",
+"Extra emergency funding, as for aid to Ukraine."
+],
+[
+"Drawdown authority",
+"Lets the US president send weapons from existing stock to partners quickly."
+],
+[
+"Foreign Military Financing",
+"US grants and loans that partners use to buy American arms."
+],
+[
+"Lend-Lease",
+"1941 US program supplying Allied nations with war materiel."
+],
+[
+"Marshall Plan",
+"US aid for Europe's recovery after 1945, running 1948 to 1951."
+],
+[
+"Status of Forces Agreement",
+"Treaty setting legal rules for foreign troops in a host country."
+],
+[
+"Host-nation support",
+"Money and services a host provides for visiting troops; Japan pays billions yearly."
+],
+[
+"ACSA",
+"Acquisition and Cross-Servicing Agreement: lets partners swap fuel, supplies and services."
+],
+[
+"GSOMIA",
+"Agreement allowing two governments to share classified military intelligence."
+],
+[
+"Export license",
+"Government permit required to sell weapons or sensitive technology abroad."
+],
+[
+"ITAR",
+"US rules controlling the export of defense items and technical data."
+],
+[
+"End-use certificate",
+"Buyer's pledge about where an arms export will be used and that it will not be resold."
+],
+[
+"Japan arms export rules",
+"Three Principles on Defense Equipment Transfer, loosened in 2014, govern exports and co-development."
+],
+[
+"Leveraged buyout",
+"Buying a company mostly with borrowed money secured against its assets."
+],
+[
+"Joint venture",
+"Two firms create a shared company for a project; common in defense bids."
+],
+[
+"Teaming agreement",
+"Contractors agree to bid together as prime and subcontractor."
+],
+[
+"Prime vs subcontractor",
+"The prime holds the government contract; subcontractors supply parts and services."
+],
+[
+"The Last Supper",
+"1993 Pentagon dinner that pushed defense firms to consolidate."
+],
+[
+"SDN list",
+"US Treasury list of sanctioned people and companies."
+],
+[
+"Secondary sanctions",
+"Penalties on third-country firms that deal with a sanctioned target."
+],
+[
+"Price cap",
+"A ceiling on what buyers pay for oil carried on Western shipping or insurance."
+],
+[
+"Tariff",
+"A tax on imported goods."
+],
+[
+"Free trade agreement",
+"Pact removing most tariffs among members, such as CPTPP and RCEP."
+],
+[
+"Currency swap line",
+"Central bank lends its currency to another, as the Fed does with the BOJ."
+],
+[
+"Debt restructuring",
+"Renegotiating a borrower's debt terms to avoid default."
+],
+[
+"Take-private",
+"Investors buy all of a listed company's shares and delist it."
+],
+[
+"SPAC",
+"Blank-check company that lists first, then merges with a private firm."
+],
+[
+"IPO",
+"Initial public offering: a company's first sale of shares to the public."
+],
+[
+"Spin-off",
+"A parent turns a division into a separately listed company."
+],
+[
+"Golden share",
+"Special share giving a government veto rights over a company's key decisions."
+]
+]
